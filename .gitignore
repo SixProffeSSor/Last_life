@@ -1,0 +1,22 @@
+# Combined gitignore for both projects
+
+# Python
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+venv/
+.env
+
+# iOS
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
